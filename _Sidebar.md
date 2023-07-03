@@ -14,5 +14,5 @@
 
 
 [home]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki
-[master]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Catalogue
-[timeseries]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
+[master]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki/master
+[timeseries]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki/timeseries
