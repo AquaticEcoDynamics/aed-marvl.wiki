@@ -8,7 +8,8 @@ NOTE: user can include multiple model outputs for time series and transect compa
 ## Configuration Example
 
  ```
-Example master module configuration:
+**Example master module configuration:**
+
 master.modules = {...
        'timeseries';...
        'transect';  ...
