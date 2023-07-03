@@ -4,16 +4,17 @@ NOTE: user can include multiple model outputs for time series and transect compa
 
 ## Configuration Summary
 
+
 | **Field name**               | **Description**                                                                       | **Options**                                                                                                                   | **Comments**                                                                                                                                                            |
 | ---------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **modules**                  | select plotting function(s) by commenting/uncommenting out the options                |  'timeseries';...                                                                                                             | time-series plot, with option to add observation and performance matrix                                                                                                 |
-|  'transect';  ...            | transect-view of water quality along a defined longitude                              |
-|  'transect_stackedArea'; ... | transect-view of water quality components, such as TN vs [PON+DON+NH4+NO3]            |
-|  'transect_exceedance'; ...  | transect-view of water quality against defined guildlines (thresholds)                |
-|  'sheet'; ...                | map-view of water quality, with options of 'movie (animation)' and time-averaging     |
-|  'curtain'; ...              | curtian-view of water quality, with options of 'movie (animation)' and time-averaging |
-|  'site_profiling'; ...       | profiling of water quality at selected sites                                          |
-|  'sediment_profiling'; ..    | profiling of sediment quality at selected sites (under development)                   |
+| **modules**                  | select plotting function(s) by commenting/uncommenting out the options                |  'timeseries';...                                                                                                             | time-series plot, with option to add observation and performance matrix                                                                                                 |
+|         |           |  'transect';  ...            | transect-view of water quality along a defined longitude                              |
+|   |            |'transect_stackedArea'; ... | transect-view of water quality components, such as TN vs [PON+DON+NH4+NO3]            |
+|    |                |'transect_exceedance'; ...  | transect-view of water quality against defined guildlines (thresholds)                |
+|           |     |'sheet'; ...                | map-view of water quality, with options of 'movie (animation)' and time-averaging     |
+|         |  | 'curtain'; ...              | curtian-view of water quality, with options of 'movie (animation)' and time-averaging |
+|       |                |'site_profiling'; ...       | profiling of water quality at selected sites                                          |
+|     |            | 'sediment_profiling'; ..    | profiling of sediment quality at selected sites (under development)                   |
 | **varname**                  | define water quality variables for plotting                                           | column 1 is the AED variable name (see AED manual for names of the variables), column 2 is the user-defined names in the plot | further options available, including 'TNTP' (calculating TN:TP stoichoimetry ratio in time series), 'DINDIP' (DIN:DIP stoichiometry ratio) and 'PONDON' (PON:DON ratio) |
 | **ncfile.name**              | define the path and name of model output file for plotting                            |                                                                                                                               | user can define multiple model output to be compared in one figure                                                                                                      |
 | **ncfile.legend**            | define legend for model to show in plots                                              |                                                                                                                               | user to assign a legend for each model                                                                                                                                  |
