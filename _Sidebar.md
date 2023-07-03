@@ -5,7 +5,7 @@
 
 ## Overview
 
-- [Home][home]
+- [Home][Home]
 
 ## User Instruction
 
