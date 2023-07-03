@@ -5,10 +5,14 @@
 
 ## Overview
 
-- [Home][Home]
+- [Home][home]
 
 ## User Instruction
 
-- [Data Catalogue][catalogue]
-- [Variable Catalogue][variables]
-- [TFV Variables][tfv]
+- [Master Module][master]
+- [Time-series Module][timeseries]
+
+
+[home]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki
+[master]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Catalogue
+[timeseries]: https://github.com/AquaticEcoDynamics/csiem-data/wiki/Variables
