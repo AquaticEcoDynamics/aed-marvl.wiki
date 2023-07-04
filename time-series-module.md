@@ -164,4 +164,3 @@ Example output of time-series module for water temperature in Coorong South Lago
 
 ![Example](https://github.com/AquaticEcoDynamics/aed-marvl/blob/main/docs/materials/timeseries-example-tailor.png)
 
-![timeseries example - tailor](https://github.com/AquaticEcoDynamics/aed-marvl/assets/56393839/4bda60f1-0956-47e0-9c04-e10c1bb85497)
