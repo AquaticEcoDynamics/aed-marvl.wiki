@@ -10,7 +10,7 @@ The sheet map plotting module can be configured to plot sheet maps or movies of 
 | **plotdepth**       | choose from surface or bottom layer       | surface or bottom                                                                    |                                                                           |
 | **Style**           | choose from ‘m_map’ or ‘none’             | ‘m_map’ or ‘none’                                                                    |                                                                           |
 | **plottype**        | choose from ‘figure’ or ‘movie’           | ‘figure’ or ‘movie’                                                                  |                                                                           |
-| **meshtype**        | choose from ‘patch’ or ‘meshgrid’         | ‘patch’: use original TFV mesh;<br />‘meshgrid’: interpolate TFV outputs into mesh grid; |                                                                           |
+| **meshtype**        | choose from ‘patch’ or ‘meshgrid’         | **‘patch’**: use original TFV mesh;<br />**‘meshgrid’**: interpolate TFV outputs into mesh grid; |                                                                           |
 | **add_quiver**      | Option to include current vectors         | 1: include; 0: not include                                                           |                                                                           |
 | **add_coastline**   | Option to include coastal line onto map   | 1: include; 0: not include                                                           |                                                                           |
 | **coastline_file**  | File path of the coastline data           |                                                                                      | Work only when add_coastline = 1; and the data is saved in a .mat format; |
@@ -91,7 +91,7 @@ sheet.dimensions = [20 10]; % Width & Height in cm
 ```
 
 ## Example outputs
-Example transect exceedance plot for suspended solids concentration against guidelines in Gladstone.
+Example sheet map output for bottom oxygen at Western Australia coastal area.
 
 ![Example](https://github.com/AquaticEcoDynamics/aed-marvl/blob/main/docs/materials/sheet-example.png)
 
