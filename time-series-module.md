@@ -14,5 +14,5 @@ The module provides two options for comparing the observations and model predict
    $P_i = P_{95}$      if $O_i>P_{95}$ <br />
    $P_i = P_5$         if $P_5>O_i$  <br />
 
-  where P_5 and P_95 are the 5th and 95th percentile of model prediction at the time of ith observation, respectively.
+  where $P_5$ and $P_{95}$ are the 5th and 95th percentile of model prediction at the time of ith observation, respectively.
 
