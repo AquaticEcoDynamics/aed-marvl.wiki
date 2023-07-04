@@ -118,3 +118,7 @@ transect.ncfile(2).col_pal_color =[[102,194,164]./255;[162 190 197]./255;[150 19
 ```
 
 ## Example outputs
+Example output of transect module for salinity in the Coorong in Sep 2018 in comparison to the observations.
+
+![Example](https://github.com/AquaticEcoDynamics/aed-marvl/blob/main/docs/materials/transect-example.png)
+
