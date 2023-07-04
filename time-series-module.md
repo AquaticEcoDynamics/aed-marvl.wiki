@@ -16,3 +16,14 @@ The module provides two options for comparing the observations and model predict
 
   where $P_5$ and $P_{95}$ are the 5th and 95th percentile of model prediction at the time of ith observation, respectively.
 
+
+**Summary of model performance skills in the time series module**
+| **Model skills** | **Description**                                         |
+| ---------------- | ------------------------------------------------------- |
+| **R**            | correlation coefficient                                 |
+| **BIAS**         | bias of model prediction relative to observations       |
+| **MAE**          | mean absolute error                                     |
+| **NMAE**         | normalized mean absolute error to mean observation      |
+| **RMS**          | root-mean square error                                  |
+| **NRMS**         | normalized root-mean square error to mean observation   |
+| **MEF**          | model efficiency, also called Nash-Sutcliffe efficiency |
