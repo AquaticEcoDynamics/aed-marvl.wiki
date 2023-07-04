@@ -82,7 +82,7 @@ The module provides two options for comparing the observations and model predict
 | **cAxis.value**               | define limits of Y axis                                                            | empty [] by default, matlab will automatically adjust the y limit |                                                                                                                                                                                                                    |
 
 
-Example timeseries module configuration: 
+## Example timeseries module configuration: 
 ```
 timeseries.start_plot_ID = 1; % select which variable to plot
 timeseries.end_plot_ID = 12;
@@ -158,3 +158,6 @@ for vvvv=1:size(MARVLs.master.varname,1)
     timeseries.cAxis(vvvv).value = [ ];
 end
 ```
+
+## Example outputs
+
