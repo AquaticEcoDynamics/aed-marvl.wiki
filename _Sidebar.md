@@ -14,5 +14,5 @@
 
 
 [home]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki
-[master]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki/master
-[timeseries]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki/timeseries
+[master]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki/Master-Module
+[timeseries]: https://github.com/AquaticEcoDynamics/aed-marvl/wiki/time-series-module
