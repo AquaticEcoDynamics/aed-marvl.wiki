@@ -1,3 +1,5 @@
+# overview
+
 The time-series plotting module is one of the core modules of MARVL. In a basic model performance assessment, the model outputs at the same location and same time of field observations are extracted and the results are compared with the observations to calculate the model skills. However, it is often seen in water quality study that multiple sites (from regular monitoring or occasional surveys) exist in an interested model domain and it is critical for the model to capture the spatial variation rather than just one site. This is especially important for areas with quick and steep bathymetry change, where both the field observations and model present strong spatiotemporal variations. Therefore, this module is designed to be able to show observations from one or multiple sites within a certain area, in comparison to the median and percentiles of model results within the same area. The users can define the size of interested area in GIS polygon files to cover just one site or a larger area with multiple sites. 
 
 The module also includes standard and advanced statistic methods to evaluate model performance scores. There are seven statistic methods available in the time-series module for assessing the model performance skills (Table 2.2.1). The readers are referred to these nice publications of Bennett et al. (2013) and Hipsey et al., (2020) for the detailed overview and discussion of these assessment methods.  Users can define which method(s) to be included in performance assessment via the configuration of the ‘skills’ field in the module. 
@@ -17,7 +19,7 @@ The module provides two options for comparing the observations and model predict
   where $P_5$ and $P_{95}$ are the 5th and 95th percentile of model prediction at the time of ith observation, respectively.
 
 
-**Summary of model performance skills in the time series module**
+# Summary of model performance skills in the time series module
 | **Model skills** | **Description**                                         |
 | ---------------- | ------------------------------------------------------- |
 | **R**            | correlation coefficient                                 |
