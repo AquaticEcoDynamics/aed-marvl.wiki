@@ -162,5 +162,5 @@ end
 ## Example outputs
 Example output of time-series module for water temperature in Coorong South Lagoon with the ‘Range’ method and Tailor diagram for model performance assessment.
 
-<img src="https://github.com/AquaticEcoDynamics/aed-marvl/docs/materials/timeseries example 1.png">  
+<img src="https://github.com/AquaticEcoDynamics/aed-marvl/docs/materials/timeseries example - tailor.png">  
 
