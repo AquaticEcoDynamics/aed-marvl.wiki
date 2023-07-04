@@ -80,3 +80,81 @@ The module provides two options for comparing the observations and model predict
 | **legendlocation**            | define legend location                                                             | 'northeastoutside' by default                                     |                                                                                                                                                                                                                    |
 | **filetype**                  | define figure file type                                                            | 'png' or 'eps'                                                    | 'png' to save figures to PNG format only; 'eps' to save figures in both EPS and 300dpi JPG formats                                                                                                                 |
 | **cAxis.value**               | define limits of Y axis                                                            | empty [] by default, matlab will automatically adjust the y limit |                                                                                                                                                                                                                    |
+
+
+Example timeseries module configuration: 
+```
+timeseries.start_plot_ID = 1; % select which variable to plot
+timeseries.end_plot_ID = 12;
+
+timeseries.plotvalidation = 1; % Add field data to figure (1 or 0)
+timeseries.plotmodel = 1;
+
+timeseries.plotdepth = {'surface','bottom'};  %  {'surface','bottom'} Cell-array with either one
+timeseries.edge_color = {[166,86,40]./255;[8,88,158]./255}; % symbol edge color for field data, surface and bottom
+timeseries.depth_range = [0.2 100];
+timeseries.validation_minmax = 0;    % option to add max/min observations
+timeseries.isModelRange = 1;         % option to plot model range with below percentile
+timeseries.pred_lims = [0.05,0.25,0.5,0.75,0.95]; % must be 5 numbers
+timeseries.alph = 0.5; % transparency
+
+timeseries.isFieldRange = 0;         % option to add plot field data range
+timeseries.fieldprctile = [10 90];
+timeseries.isHTML = 1;
+
+% polygon file define the site areas
+timeseries.polygon_file = 'E:\database\AED-MARVL-v0.4\Projects\Erie\GIS\erie_validation_v4.shp';
+
+% option to plot all sites or selected sites
+timeseries.plotAllsites = 1;
+if timeseries.plotAllsites == 0
+    timeseries.plotsite = [1];
+end
+
+% section for model skill calculations
+timeseries.add_error = 1;
+timeseries.isSaveErr = 1;
+timeseries.obsTHRESH = 5;
+timeseries.showSkill = 1;
+timeseries.scoremethod = 'range'; % 'range' or 'median'
+timeseries.SkillStyle = 'score'; % 'score' for score table or 'tailor' for tailor diagram
+
+% selection of model skill assessment, 1: activated; 0: not activated
+timeseries.skills = [1,... % r: regression coefficient (0-1)
+    1,... % BIAS: bias relative to mean observation (%)
+    1,... % MAE: mean absolute error
+    1,... % RMSE: root mean square error
+    1,... % NMAE: MAE normalized to mean observation
+    1,... % NRMS: RMSE normalized to mean observation
+    1,... % MEF: model efficienty, Nash-Sutcliffe Efficiency
+    ];
+timeseries.outputdirectory = 'E:\database\AED-MARVL-v0.4\Projects\Erie\plotting\timeseries_testF\RAW\';
+timeseries.htmloutput = 'E:\database\AED-MARVL-v0.4\Projects\Erie\plotting\timeseries_testF\HTML\';
+timeseries.ErrFilename = 'E:\database\AED-MARVL-v0.4\Projects\Erie\plotting\timeseries_testF\errormatrix.mat';
+
+timeseries.ncfile(1).symbol = {'-','-'};
+timeseries.ncfile(1).colour = {[166,86,40]./255;[8,88,158]./255};% Surface and Bottom
+timeseries.ncfile(1).col_pal_color_surf =[[254,232,200]./255;[252,141,89]./255]; % color1: 5-95 perc; color2: 25-75 perc
+timeseries.ncfile(1).col_pal_color_bot  =[[222,235,247]./255;[107,174,214]./255];
+
+% plotting configuration
+timeseries.datearray = datenum(2013,5:1:10,01);
+timeseries.dateformat = 'mm/yy';
+
+%timeseries.dimc = [0.9 0.9 0.9]; % dimmest (lightest) color
+timeseries.istitled = 1;
+timeseries.isylabel = 1;
+timeseries.islegend = 1;
+timeseries.isYlim   = 1;
+%timeseries.isGridon = 1;
+timeseries.dimensions = [15 7.5]; % Width & Height in cm
+
+timeseries.dailyave = 0; % 1 for daily average, 0 for model output interval. 
+
+timeseries.legendlocation = 'northeastoutside';
+timeseries.filetype = 'eps';
+
+for vvvv=1:size(MARVLs.master.varname,1)
+    timeseries.cAxis(vvvv).value = [ ];
+end
+```
