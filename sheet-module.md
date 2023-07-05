@@ -96,6 +96,6 @@ Example sheet map output for bottom oxygen at Western Australia coastal area.
 ![Example](https://github.com/AquaticEcoDynamics/aed-marvl/blob/main/docs/materials/sheet-example.png)
 
 https://github.com/AquaticEcoDynamics/aed-marvl/assets/56393839/f14b6580-976a-4386-85e3-fe77baceffd9
-
+https://github.com/AquaticEcoDynamics/aed-marvl/blob/main/docs/materials/WQ_OXY_OXY.mp4
 
 <video src="[LINK](https://github.com/AquaticEcoDynamics/aed-marvl/blob/main/docs/materials/WQ_OXY_OXY.mp4)" controls="controls" style="max-width: 730px;"> </video>
