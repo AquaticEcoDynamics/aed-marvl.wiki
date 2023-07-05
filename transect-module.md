@@ -44,7 +44,7 @@ The transect plotting module is used for producing model predictions along a def
 
 ## Configuration Example
 
-```
+```matlab
 transect.start_plot_ID = 1;
 transect.end_plot_ID = 1;
  
