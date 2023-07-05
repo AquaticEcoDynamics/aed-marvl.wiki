@@ -83,7 +83,7 @@ The module provides two options for comparing the observations and model predict
 
 
 ## Example timeseries module configuration: 
-```
+```matlab
 timeseries.start_plot_ID = 1; % select which variable to plot
 timeseries.end_plot_ID = 12;
 
