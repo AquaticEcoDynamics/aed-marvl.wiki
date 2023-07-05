@@ -7,8 +7,8 @@ The module also includes standard and advanced statistic methods to evaluate mod
 The module provides two options for comparing the observations and model prediction when multiple sites exist at the same time in a define polygon. These options can be configured in the ‘scoremethod’ field of the module, which include:
 
 * Median: when this option is activated, the median value of all observations is compared to the median value of model predictions. E.g. <br />
-         ** $O_i = O_{50}$ <br />
-         ** $P_i = P_{50}$ <br />
+  - $O_i = O_{50}$ <br />
+  - $P_i = P_{50}$ <br />
   where $O_{50}$ and $P_{50}$ are the 50th percentile of observation and model prediction at the time of ith observation, respectively.
 
 * Range: when this option is activated, the median value of all observations is compared to the range of model prediction in the define polygon. For example, if the user define the model range to be ‘timeseries.pred_lims = [0.05,0.25,0.5,0.75,0.95]’, then the range is taken as the 5th and 95th of model prediction, and the model prediction is considered satisfying if the median observation sit within the range. Otherwise the nearest prediction of the range to the median prediction is used. E.g. <br />
