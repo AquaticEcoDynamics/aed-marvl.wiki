@@ -37,7 +37,7 @@ The transect exceedance plotting module is also a variant of the transect plotti
 
 ## Configuration Example
 
-```
+```matlab
 transectExc.start_plot_ID = 13;
 transectExc.end_plot_ID = 13;
 
