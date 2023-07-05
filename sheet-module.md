@@ -40,7 +40,7 @@ The sheet map plotting module can be configured to plot sheet maps or movies of 
 
 ## Configuration Example
 
-```
+```ruby
 sheet.start_plot_ID = 1;
 sheet.end_plot_ID = 1;
 
