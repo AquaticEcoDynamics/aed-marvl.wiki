@@ -28,7 +28,7 @@ The site profiling plotting module is for plotting water quality at selected sit
 
 ## Configuration Example
 
-```
+```matlab
 profile.start_plot_ID = 1;
 profile.end_plot_ID = 1;
 
