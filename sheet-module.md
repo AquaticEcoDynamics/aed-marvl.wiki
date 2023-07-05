@@ -83,9 +83,6 @@ sheet.cAxis(1).value = [28 35];
 sheet.dimc = [0.9 0.9 0.9]; % dimmest (lightest) color
 sheet.istitled = 1;
 sheet.isColorbar = 1;
-sheet.Xlim     = [ ];
-sheet.Ylim     = [ ];
-sheet.isAxison = 1;
 sheet.dimensions = [20 10]; % Width & Height in cm
 
 ```
