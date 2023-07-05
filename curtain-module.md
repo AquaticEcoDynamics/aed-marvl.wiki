@@ -39,7 +39,7 @@ The curtain plotting module can also be configured to plot curtain views in pict
 
 ## Configuration Example
 
-```
+```matlab
 curtain.start_plot_ID = 1;
 curtain.end_plot_ID = 1;
 curtain.polyline = 'W:/Jayden/plotting/Curtain_polyline_100m_QC.shp';
