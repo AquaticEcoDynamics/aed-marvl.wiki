@@ -32,9 +32,9 @@ The plotting functions have been tested within several case studies, including C
 
 ## Execution Instruction
 - Colone the `aed-marvl` repository onto local computer
-- Open Matlab (version 2020 or later versions), go to the local `aed-marvl` folder and  add the paths to tools/libraries by entering
+- Open Matlab (version 2020 or later versions), add the paths to the aed-marvl tools/libraries by entering
  ```
- addpath(genpath('./'))
+ addpath(genpath('{your aed-marvl repository}'))
  ```
 - Go to `aed-marvl/{your project}/` folder, edit the `MARVL.m` to configure the plots (use the 'MARVL.m' under example folder as templates);
 - Under the `aed-marvl/{your project}/` path, start the plotting by entering
@@ -48,4 +48,11 @@ The plotting functions have been tested within several case studies, including C
 
 ## MARVL Configuration
 - The MARVL user instruction documentation is available in docs/MARVL user instruction.docx
+ 
+## Reference
+- Bennett, N.D., Croke, B.F.W., Guariso, G., Guillaume, J.H.A., Hamilton, S.H., Jakeman, A.J., Marsili-Libelli, S., Newham, L.T.H., Norton, J.P., Perrin, C., Pierce, S. A., Robson, B., Seppelt, R., Voinov, A.A., Fath, B.D., Andreassian, V., 2013. Characterising performance of environmental models. Environ. Model. Software 40, 1–20.
+- Hipsey, M.R. et al., 2020. A system of metrics for the assessment and improvement of aquatic ecosystem models. Environmental Modelling and Software, 128, 104697. 
+- Huang, P., Busch B., Hipsey, M.R., 2023. The AED Model Assessment, Reporting, and Visualisation Library (MARVL) v1.1, User Instruction. AED Report #R**, The University of Western Australia, Perth, Australia. 41pp.
+- Hipsey, M.R., ed. (2022) Modelling Aquatic Eco-Dynamics: Overview of the AED modular simulation platform. Zenodo repository. DOI: 10.5281/zenodo.6516222.
+
  
